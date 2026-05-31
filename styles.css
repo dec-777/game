@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Consolas, "Microsoft YaHei", monospace;
+  color: #d7fff9;
+  background:
+    linear-gradient(rgba(0, 255, 255, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 0, 255, .06) 1px, transparent 1px),
+    radial-gradient(circle at 50% 0%, #35104d, #05070f 58%);
+  background-size: 28px 28px, 28px 28px, cover;
+}
+
+main {
+  width: min(92vw, 540px);
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 16px;
+  color: #00fff0;
+  font-size: 42px;
+  text-shadow: 0 0 8px #00fff0, 0 0 22px #ff2bd6;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.hud span,
+button {
+  border: 1px solid #00fff0;
+  background: rgba(5, 7, 15, .78);
+  box-shadow: 0 0 14px rgba(0, 255, 240, .35);
+}
+
+.hud span {
+  padding: 10px 14px;
+}
+
+button {
+  padding: 10px 16px;
+  color: #05070f;
+  cursor: pointer;
+  font-weight: 700;
+  background: #00fff0;
+}
+
+button:hover {
+  background: #ff2bd6;
+  border-color: #ff2bd6;
+}
+
+canvas {
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 1;
+  border: 2px solid #ff2bd6;
+  background: #070914;
+  box-shadow: 0 0 26px rgba(255, 43, 214, .45), inset 0 0 22px rgba(0, 255, 240, .12);
+}
+
+#status {
+  min-height: 24px;
+  color: #ffeb6b;
+}
